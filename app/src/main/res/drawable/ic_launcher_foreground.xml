@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Znicz: płomień nad smukłą lampką. Rysowany w polu 108x108 (bezpieczna strefa 66x66 w środku). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- poświata -->
+    <path
+        android:fillColor="#26C9A96E"
+        android:pathData="M54,22 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+    <!-- płomień -->
+    <path
+        android:fillColor="#FFD8B878"
+        android:pathData="M54,12 C59,20 63,25 63,31 C63,37 59,41 54,41 C49,41 45,37 45,31 C45,25 49,20 54,12 Z" />
+    <path
+        android:fillColor="#FFF3E3BE"
+        android:pathData="M54,24 C56.5,28 58,30.5 58,33 C58,35.8 56.2,37.5 54,37.5 C51.8,37.5 50,35.8 50,33 C50,30.5 51.5,28 54,24 Z" />
+    <!-- knot -->
+    <path
+        android:fillColor="#FF3A3A3E"
+        android:pathData="M53.2,40 L54.8,40 L54.8,46 L53.2,46 Z" />
+    <!-- lampka -->
+    <path
+        android:fillColor="#FFB9B4AB"
+        android:pathData="M40,46 L68,46 L66,52 L42,52 Z" />
+    <path
+        android:fillColor="#FF8E8A83"
+        android:pathData="M42,52 L66,52 L63,90 C63,93 61,95 58,95 L50,95 C47,95 45,93 45,90 Z" />
+    <path
+        android:fillColor="#FFA39F97"
+        android:pathData="M47,56 L51,56 L49.5,90 L47.5,90 Z" />
+</vector>

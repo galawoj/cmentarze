@@ -1,0 +1,20 @@
+# Android / Gradle
+.gradle/
+build/
+/app/build/
+/local.properties
+/keystore/
+*.jks
+*.keystore
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Materiały źródłowe (duże pliki – trzymane lokalnie, nie w repozytorium)
+*.dxf
+Brief.doc
+*-20260930T*Z-1-001/
+zdjecia/
