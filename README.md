@@ -85,4 +85,5 @@ Groby bez zdjęć, w których wyświetla się „Zdjęcie wkrótce”: Górecki,
 
 - Kotlin, Jetpack Compose (Material 3), Maps Compose, Coil, kotlinx.serialization.
 - `minSdk 26`, `targetSdk 35`. Budowanie: `./gradlew assembleDebug`. Klucz map podaje się w `local.properties` jako `MAPS_API_KEY=...` albo w zmiennej środowiskowej.
+- Klucz map jest w `keys.properties` (sekret `MAPS_API_KEY` w GitHub Actions ma pierwszeństwo).
 - Pliki źródłowe (DXF, Brief, oryginalne zdjęcia) nie trafiają do repozytorium (`.gitignore`). Narzędzie do zdjęć: `tools/process_photos.py`.

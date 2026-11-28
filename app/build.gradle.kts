@@ -12,8 +12,13 @@ val localProps = Properties().apply {
     val f = rootProject.file("local.properties")
     if (f.exists()) f.inputStream().use { load(it) }
 }
+val keyProps = Properties().apply {
+    val f = rootProject.file("keys.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
 val mapsApiKey: String = System.getenv("MAPS_API_KEY")?.takeIf { it.isNotBlank() }
-    ?: localProps.getProperty("MAPS_API_KEY", "")
+    ?: localProps.getProperty("MAPS_API_KEY")?.takeIf { it.isNotBlank() }
+    ?: keyProps.getProperty("MAPS_API_KEY", "")
 
 // Wspólny klucz podpisu (opcjonalny) – dzięki niemu kolejne wersje instalują się jako aktualizacja
 val keystoreFile = rootProject.file("keystore/release.jks")
