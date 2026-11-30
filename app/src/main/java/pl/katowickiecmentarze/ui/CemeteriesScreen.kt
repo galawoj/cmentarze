@@ -70,6 +70,10 @@ fun CemeteriesScreen(data: AppData, onOpen: (Cemetery) -> Unit) {
         items(data.cemeteries, key = { it.id }) { c ->
             CemeteryCard(data, c, onClick = { onOpen(c) }, modifier = Modifier.padding(horizontal = 16.dp))
         }
+        item {
+            Spacer(Modifier.height(18.dp))
+            AboutFooter()
+        }
     }
 }
 

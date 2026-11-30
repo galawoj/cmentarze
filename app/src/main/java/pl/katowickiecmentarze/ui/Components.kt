@@ -7,6 +7,7 @@ import android.net.Uri
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -195,6 +196,53 @@ fun InfoBanner(text: String, modifier: Modifier = Modifier) {
     ) {
         Candle(Modifier.size(18.dp))
         Text(text, style = MaterialTheme.typography.bodySmall, color = Palette.StoneMuted)
+    }
+}
+
+const val AUTHOR_NAME = "Wojciech Galas"
+const val AUTHOR_EMAIL = "galawoj@gmail.com"
+
+/** Dyskretna stopka z informacją o autorze – na samym dole listy cmentarzy. */
+@Composable
+fun AboutFooter(modifier: Modifier = Modifier) {
+    val context = LocalContext.current
+    Column(
+        modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 8.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Ornament(Modifier.width(140.dp), color = Palette.Line)
+        Spacer(Modifier.height(14.dp))
+        Text(
+            "Katowickie Cmentarze · wersja ${pl.katowickiecmentarze.BuildConfig.VERSION_NAME}",
+            style = MaterialTheme.typography.labelSmall,
+            color = Palette.StoneMuted.copy(alpha = 0.7f),
+        )
+        Spacer(Modifier.height(4.dp))
+        Text(
+            "Autor: $AUTHOR_NAME",
+            style = MaterialTheme.typography.bodySmall,
+            color = Palette.StoneMuted,
+        )
+        Text(
+            AUTHOR_EMAIL,
+            style = MaterialTheme.typography.bodySmall,
+            color = Palette.CandleSoft,
+            modifier = Modifier
+                .clip(RoundedCornerShape(6.dp))
+                .clickable { writeToAuthor(context) }
+                .padding(horizontal = 6.dp, vertical = 2.dp),
+        )
+    }
+}
+
+/** Otwiera aplikację pocztową z wiadomością do autora. */
+fun writeToAuthor(context: Context) {
+    val mail = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$AUTHOR_EMAIL"))
+        .putExtra(Intent.EXTRA_SUBJECT, "Katowickie Cmentarze")
+    try {
+        context.startActivity(mail)
+    } catch (e: ActivityNotFoundException) {
+        // brak aplikacji pocztowej – nic nie robimy, adres i tak jest widoczny
     }
 }
 
