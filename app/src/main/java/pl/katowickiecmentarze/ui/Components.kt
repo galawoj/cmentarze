@@ -21,6 +21,9 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.MailOutline
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -225,24 +228,49 @@ fun AboutFooter(modifier: Modifier = Modifier) {
             color = Palette.StoneMuted,
         )
         Row(verticalAlignment = Alignment.CenterVertically) {
-            FooterLink(AUTHOR_EMAIL) { writeToAuthor(context) }
-            Text("·", style = MaterialTheme.typography.bodySmall, color = Palette.StoneMuted.copy(alpha = 0.6f))
-            FooterLink("@$AUTHOR_INSTAGRAM") { openInstagram(context) }
+            FooterLink(AUTHOR_EMAIL, onClick = { writeToAuthor(context) }) {
+                Icon(Icons.Outlined.MailOutline, contentDescription = "E-mail", tint = Palette.CandleSoft, modifier = Modifier.size(14.dp))
+            }
+            Spacer(Modifier.width(6.dp))
+            FooterLink("@$AUTHOR_INSTAGRAM", onClick = { openInstagram(context) }) {
+                InstagramGlyph(Palette.CandleSoft, Modifier.size(13.dp))
+            }
         }
     }
 }
 
 @Composable
-private fun FooterLink(text: String, onClick: () -> Unit) {
-    Text(
-        text,
-        style = MaterialTheme.typography.bodySmall,
-        color = Palette.CandleSoft,
-        modifier = Modifier
+private fun FooterLink(text: String, onClick: () -> Unit, icon: @Composable () -> Unit) {
+    Row(
+        Modifier
             .clip(RoundedCornerShape(6.dp))
             .clickable(onClick = onClick)
-            .padding(horizontal = 6.dp, vertical = 2.dp),
-    )
+            .padding(horizontal = 6.dp, vertical = 3.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        icon()
+        Spacer(Modifier.width(5.dp))
+        Text(text, style = MaterialTheme.typography.bodySmall, color = Palette.CandleSoft)
+    }
+}
+
+/** Jednokolorowy znak Instagrama: zaokrąglony kwadrat, obiektyw i kropka. */
+@Composable
+fun InstagramGlyph(color: Color, modifier: Modifier = Modifier) {
+    Canvas(modifier) {
+        val s = size.minDimension
+        val stroke = androidx.compose.ui.graphics.drawscope.Stroke(width = s * 0.1f)
+        val inset = s * 0.05f
+        drawRoundRect(
+            color,
+            topLeft = Offset(inset, inset),
+            size = androidx.compose.ui.geometry.Size(s - 2 * inset, s - 2 * inset),
+            cornerRadius = androidx.compose.ui.geometry.CornerRadius(s * 0.28f),
+            style = stroke,
+        )
+        drawCircle(color, radius = s * 0.21f, center = Offset(s / 2, s / 2), style = stroke)
+        drawCircle(color, radius = s * 0.06f, center = Offset(s * 0.74f, s * 0.26f))
+    }
 }
 
 /** Otwiera profil autora na Instagramie (aplikacja Instagram albo przeglądarka). */
