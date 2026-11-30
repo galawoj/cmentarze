@@ -31,10 +31,8 @@ def poly(pts, photo=True):
 LEFT = [
     (97, 73),                                   # czubek
     (140, 108), (185, 148), (230, 190), (272, 232),   # górna krawędź opadająca do środka
-    (268, 262), (267, 300), (267, 356),         # styk skrzydeł; niżej wierzchołek ostrołuku
-    # lewa krawędź prześwitu (ostrołuk rozszerzający się ku dołowi)
-    (265.5, 370), (262.5, 395), (260, 407), (258, 425), (256, 450), (252.5, 475),
-    (249, 500), (246, 525), (244.5, 550), (244, 565),
+    (268, 262), (266, 300), (264, 345),         # styk ze skrzydłem prawym
+    (257, 400), (252, 470), (250, 530), (249, 565),   # wewnętrzna krawędź „nogi”
     (138, 565),                                 # podstawa
     # zewnętrzna, poszarpana krawędź (od dołu do góry)
     (150, 535), (140, 505), (153, 480), (138, 455), (146, 425), (129, 395),
@@ -49,10 +47,8 @@ RIGHT = [
     (549, 226), (553, 240), (540, 252), (545, 268), (522, 285), (526, 300),
     (498, 318), (502, 332), (470, 346), (458, 352), (463, 380), (451, 402),
     (463, 430), (448, 460), (459, 500), (451, 530), (464, 565),
-    (317, 565),                                 # podstawa
-    # prawa krawędź prześwitu – mocniej wybrzuszona niż lewa
-    (314, 537), (310, 512), (305, 490), (300, 470), (296, 450), (292.5, 432),
-    (286, 412), (281, 397), (275, 380), (270, 365), (267, 356),
+    (293, 565),                                 # podstawa
+    (289, 500), (291, 440), (283, 380), (275, 345),   # wewnętrzna krawędź „nogi”
 ]
 
 
@@ -88,7 +84,7 @@ for y in (198, 216):
 GROUND = 565
 
 # --- Znicz przed pomnikiem, pod szczeliną między skrzydłami ---
-ZX = T((281, 0))[0]            # znicz stoi w prześwicie (ostrołuku) między skrzydłami
+ZX = T((268, 0))[0]
 ZB = T((0, GROUND))[1]          # dolna krawędź znicza = podstawa pomnika
 
 
@@ -104,7 +100,7 @@ def flame(cx, top, bot, w):
     return poly(pts, photo=False)
 
 
-def znicz_layers(k=0.67):
+def znicz_layers(k=0.78):
     cx, b = ZX, ZB
 
     def Z(pts):
@@ -115,8 +111,14 @@ def znicz_layers(k=0.67):
     lid = Z([(cx - 4.9, b - 10.2), (cx + 4.9, b - 10.2), (cx + 3.9, b - 12.6), (cx - 3.9, b - 12.6)])
     foot = Z([(cx - 5.4, b - 2.2), (cx + 5.4, b - 2.2), (cx + 5.4, b), (cx - 5.4, b)])
     shine = Z([(cx - 3.1, b - 9), (cx - 2.1, b - 9), (cx - 2.4, b - 3.4), (cx - 3.4, b - 3.4)])
+    # cienki obrys w kolorze tła oddzielający znicz od złotych skrzydeł
+    o = 0.9
+    halo_body = Z([(cx - 5.4 - o, b + o), (cx + 5.4 + o, b + o), (cx + 5.4 + o, b - 6),
+                   (cx + 4.9 + o, b - 12.6 - o), (cx - 4.9 - o, b - 12.6 - o), (cx - 5.4 - o, b - 6)])
     fl = lambda top, bot, w: flame(cx, b - (b - top) * k, b - (b - bot) * k, w * k)
     return [
+        dict(name='obrys znicza', fill=BG, d=poly(halo_body, False)),
+        dict(name='obrys płomienia', fill=BG, d=fl(b - 26.6, b - 12, 4.6)),
         dict(name='płomień', fill='#F2A443', d=fl(b - 25, b - 13.2, 3.4)),
         dict(name='jądro płomienia', fill='#FFF3D2', d=fl(b - 20.5, b - 13.6, 1.7)),
         dict(name='pokrywka znicza', fill=GOLD, d=poly(lid, False)),
