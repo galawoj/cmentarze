@@ -201,6 +201,7 @@ fun InfoBanner(text: String, modifier: Modifier = Modifier) {
 
 const val AUTHOR_NAME = "Wojciech Galas"
 const val AUTHOR_EMAIL = "galawoj@gmail.com"
+const val AUTHOR_INSTAGRAM = "galaswojciech"
 
 /** Dyskretna stopka z informacją o autorze – na samym dole listy cmentarzy. */
 @Composable
@@ -223,15 +224,34 @@ fun AboutFooter(modifier: Modifier = Modifier) {
             style = MaterialTheme.typography.bodySmall,
             color = Palette.StoneMuted,
         )
-        Text(
-            AUTHOR_EMAIL,
-            style = MaterialTheme.typography.bodySmall,
-            color = Palette.CandleSoft,
-            modifier = Modifier
-                .clip(RoundedCornerShape(6.dp))
-                .clickable { writeToAuthor(context) }
-                .padding(horizontal = 6.dp, vertical = 2.dp),
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            FooterLink(AUTHOR_EMAIL) { writeToAuthor(context) }
+            Text("·", style = MaterialTheme.typography.bodySmall, color = Palette.StoneMuted.copy(alpha = 0.6f))
+            FooterLink("@$AUTHOR_INSTAGRAM") { openInstagram(context) }
+        }
+    }
+}
+
+@Composable
+private fun FooterLink(text: String, onClick: () -> Unit) {
+    Text(
+        text,
+        style = MaterialTheme.typography.bodySmall,
+        color = Palette.CandleSoft,
+        modifier = Modifier
+            .clip(RoundedCornerShape(6.dp))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 6.dp, vertical = 2.dp),
+    )
+}
+
+/** Otwiera profil autora na Instagramie (aplikacja Instagram albo przeglądarka). */
+fun openInstagram(context: Context) {
+    val url = Uri.parse("https://www.instagram.com/$AUTHOR_INSTAGRAM/")
+    try {
+        context.startActivity(Intent(Intent.ACTION_VIEW, url))
+    } catch (e: ActivityNotFoundException) {
+        // brak przeglądarki – nazwa profilu i tak jest widoczna
     }
 }
 
