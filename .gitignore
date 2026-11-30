@@ -21,3 +21,4 @@ zdjecia/
 
 # Podgląd kadrów generowany przez tools/process_photos.py --review
 tools/podglad_kadrow.jpg
+__pycache__/
