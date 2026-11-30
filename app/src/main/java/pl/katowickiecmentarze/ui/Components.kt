@@ -233,7 +233,7 @@ fun AboutFooter(modifier: Modifier = Modifier) {
             }
             Spacer(Modifier.width(6.dp))
             FooterLink("@$AUTHOR_INSTAGRAM", onClick = { openInstagram(context) }) {
-                InstagramGlyph(Modifier.size(15.dp))
+                InstagramGlyph(Palette.CandleSoft, Modifier.size(14.dp))
             }
         }
     }
@@ -254,17 +254,9 @@ private fun FooterLink(text: String, onClick: () -> Unit, icon: @Composable () -
     }
 }
 
-private val InstagramGradient = arrayOf(
-    0.00f to Color(0xFFFFD600),
-    0.25f to Color(0xFFFF7A00),
-    0.50f to Color(0xFFFF0069),
-    0.75f to Color(0xFFD300C5),
-    1.00f to Color(0xFF7638FA),
-)
-
-/** Znak Instagrama w oficjalnych proporcjach (siatka 24×24) z firmowym gradientem – link do profilu autora. */
+/** Znak Instagrama w oficjalnych proporcjach (siatka 24×24), jednokolorowy – link do profilu autora. */
 @Composable
-fun InstagramGlyph(modifier: Modifier = Modifier) {
+fun InstagramGlyph(color: Color, modifier: Modifier = Modifier) {
     Canvas(modifier) {
         val u = size.minDimension / 24f
         fun rr(a: Float, b: Float, r: Float) = androidx.compose.ui.geometry.RoundRect(
@@ -280,14 +272,7 @@ fun InstagramGlyph(modifier: Modifier = Modifier) {
             addOval(oval(12f, 12f, 4.0f))
             addOval(oval(18.4f, 5.6f, 1.44f))        // kropka
         }
-        drawPath(
-            glyph,
-            Brush.radialGradient(
-                *InstagramGradient,
-                center = Offset(0.25f * 24 * u, 1.05f * 24 * u),
-                radius = 1.25f * 24 * u,
-            ),
-        )
+        drawPath(glyph, color)
     }
 }
 
