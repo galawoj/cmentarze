@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="graphite">#FF141416</color>
-    <color name="ic_background">#FF1C1C1F</color>
+    <color name="ic_background">#FF18202F</color>
 
     <style name="Theme.Cmentarze" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/graphite</item>

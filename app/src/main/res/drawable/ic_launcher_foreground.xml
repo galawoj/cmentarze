@@ -1,33 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Znicz: płomień nad smukłą lampką. Rysowany w polu 108x108 (bezpieczna strefa 66x66 w środku). -->
+<!-- Logo: dwa złote skrzydła Pomnika Powstańców Śląskich (barwy Śląska: złoto na błękicie),
+     między nimi płomień znicza, poniżej czerwony znicz i wstęga pamięci.
+     Pole 108x108, treść w bezpiecznym kole o promieniu ~33. Źródło: tools/logo/. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- poświata -->
+    <!-- skrzydło lewe -->
     <path
-        android:fillColor="#26C9A96E"
-        android:pathData="M54,22 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+        android:fillColor="#FFD6B575"
+        android:fillType="evenOdd"
+        android:pathData="M50.6,78 50.2,33.5 Q40.6,30.55 31,30 L29.16,32 32.46,34.78 33.43,37.97 31.73,39.88 34.79,42.41 35.71,45.38 34.16,47.2 36.99,49.48 37.84,52.22 36.43,53.96 39.03,55.99 39.83,58.5 38.56,60.16 40.93,61.93 41.66,64.22 40.54,65.79 42.68,67.31 43.36,69.38 42.38,70.86 44.28,72.13 44.9,73.97 44.07,75.37 45.74,76.39 46.3,78 Z" />
+    <!-- skrzydło prawe -->
+    <path
+        android:fillColor="#FFD6B575"
+        android:fillType="evenOdd"
+        android:pathData="M57.4,78 57.8,32 Q67.65,28.8 77.5,28 L79.32,30.07 75.97,33.06 74.96,36.44 76.63,38.41 73.53,41.12 72.58,44.25 74.11,46.13 71.24,48.56 70.36,51.44 71.75,53.22 69.12,55.38 68.3,58 69.56,59.69 67.16,61.56 66.41,63.94 67.52,65.53 65.37,67.12 64.68,69.25 65.65,70.75 63.73,72.06 63.11,73.94 63.94,75.35 62.26,76.38 61.7,78 Z" />
+    <!-- żebra skrzydeł -->
+    <path
+        android:fillColor="#FF8A6E44"
+        android:fillType="evenOdd"
+        android:pathData="M32.46,34.18 45.25,35.81 32.46,35.38 Z M34.79,41.84 45.35,41.69 34.79,42.98 Z M36.99,48.94 45.58,47.56 36.99,50.02 Z M39.03,55.48 45.91,53.35 39.03,56.5 Z M40.93,61.45 46.33,59.01 40.93,62.41 Z M42.68,66.86 46.82,64.47 42.68,67.76 Z M44.28,71.71 47.36,69.66 44.28,72.55 Z M75.97,32.46 62.87,34.3 75.97,33.66 Z M73.53,40.55 62.75,40.43 73.53,41.7 Z M71.24,48.02 62.5,46.54 71.24,49.1 Z M69.12,54.87 62.15,52.56 69.12,55.88 Z M67.16,61.08 61.71,58.43 67.16,62.04 Z M65.37,66.67 61.2,64.08 65.37,67.58 Z M63.73,71.64 60.65,69.43 63.73,72.48 Z " />
+    <!-- wstęga -->
+    <path
+        android:fillColor="#FFD6B575"
+        android:fillType="evenOdd"
+        android:pathData="M36,82.2C44,79.4 50,80.6 56,81.4C63,82.3 68,82 73,79.6 L73.4,80.6C68.5,84 62.5,84.3 55.6,83.3C49.5,82.4 43,81.6 36,82.2 Z" />
     <!-- płomień -->
     <path
-        android:fillColor="#FFD8B878"
-        android:pathData="M54,12 C59,20 63,25 63,31 C63,37 59,41 54,41 C49,41 45,37 45,31 C45,25 49,20 54,12 Z" />
+        android:fillColor="#FFF2A443"
+        android:fillType="evenOdd"
+        android:pathData="M54,41.5C54.92,46.38 57.7,50.27 57.7,55.15C57.7,58.66 56.03,61 54,61C51.97,61 50.3,58.66 50.3,55.15C50.3,50.27 53.08,46.38 54,41.5 Z" />
+    <!-- jądro płomienia -->
     <path
-        android:fillColor="#FFF3E3BE"
-        android:pathData="M54,24 C56.5,28 58,30.5 58,33 C58,35.8 56.2,37.5 54,37.5 C51.8,37.5 50,35.8 50,33 C50,30.5 51.5,28 54,24 Z" />
-    <!-- knot -->
+        android:fillColor="#FFFFF3D2"
+        android:fillType="evenOdd"
+        android:pathData="M54,49C54.48,51.8 55.9,54.04 55.9,56.84C55.9,58.86 55.05,60.2 54,60.2C52.95,60.2 52.1,58.86 52.1,56.84C52.1,54.04 53.52,51.8 54,49 Z" />
+    <!-- pokrywka znicza -->
     <path
-        android:fillColor="#FF3A3A3E"
-        android:pathData="M53.2,40 L54.8,40 L54.8,46 L53.2,46 Z" />
-    <!-- lampka -->
+        android:fillColor="#FFD6B575"
+        android:fillType="evenOdd"
+        android:pathData="M48.4,66.2 59.6,66.2 58.6,63.6 49.4,63.6 Z M51.8,63.6 56.2,63.6 55.6,62.3 52.4,62.3 Z" />
+    <!-- szkło znicza -->
     <path
-        android:fillColor="#FFB9B4AB"
-        android:pathData="M40,46 L68,46 L66,52 L42,52 Z" />
+        android:fillColor="#FFA3313A"
+        android:fillType="evenOdd"
+        android:pathData="M49,66.8C47.2,70.5 47.4,75 49.2,77.2 L58.8,77.2C60.6,75 60.8,70.5 59,66.8 Z" />
+    <!-- refleks -->
     <path
-        android:fillColor="#FF8E8A83"
-        android:pathData="M42,52 L66,52 L63,90 C63,93 61,95 58,95 L50,95 C47,95 45,93 45,90 Z" />
+        android:fillColor="#FFC9535B"
+        android:fillType="evenOdd"
+        android:pathData="M50.8,68.3C49.6,70.8 49.7,73.8 50.8,75.6 L51.8,75.6C50.9,73.8 50.9,70.8 51.8,68.3 Z" />
+    <!-- podstawa znicza -->
     <path
-        android:fillColor="#FFA39F97"
-        android:pathData="M47,56 L51,56 L49.5,90 L47.5,90 Z" />
+        android:fillColor="#FF8A6E44"
+        android:fillType="evenOdd"
+        android:pathData="M47.8,77.2 60.2,77.2 59.6,79.4 48.4,79.4 Z" />
 </vector>

@@ -18,3 +18,6 @@ captures/
 Brief.doc
 *-20260930T*Z-1-001/
 zdjecia/
+
+# Podgląd kadrów generowany przez tools/process_photos.py --review
+tools/podglad_kadrow.jpg

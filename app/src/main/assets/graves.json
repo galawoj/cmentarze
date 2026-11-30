@@ -63,14 +63,19 @@
       "name": "Henryk Mikołaj Górecki", "years": "1933–2010", "role": "Kompozytor",
       "bio": "Jeden z najwybitniejszych polskich kompozytorów XX wieku, autor III Symfonii „Symfonii pieśni żałosnych”. Przez lata związany z Akademią Muzyczną w Katowicach, której był profesorem i rektorem.",
       "location": "Przy głównej alei, tuż na północ od kaplicy.",
-      "lat": 50.249578, "lon": 19.020940, "photos": []
+      "lat": 50.249578, "lon": 19.020940, "photos": [
+        { "file": "grob_gorecki.webp", "caption": "Grób Henryka Mikołaja Góreckiego" },
+        { "file": "grob_gorecki_tablica.webp", "caption": "Płyta z imieniem i nazwiskiem" }
+      ]
     },
     {
       "id": "ligon", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 2,
       "name": "Stanisław Ligoń", "years": "1879–1954", "role": "Pisarz, grafik, działacz narodowy",
       "bio": "„Karlik z Kocyndra” – pisarz, grafik i działacz narodowy, główny rysownik plebiscytowego pisma satyrycznego „Kocynder”. Popularyzator gwary i kultury śląskiej, związany z katowickim radiem.",
       "location": "Przy głównej alei, kilkanaście metrów na północ od kaplicy.",
-      "lat": 50.249698, "lon": 19.020951, "photos": []
+      "lat": 50.249698, "lon": 19.020951, "photos": [
+        { "file": "grob_ligon.webp", "caption": "Grób rodziny Ligoniów – środkowa tablica: Wanda i Stanisław Ligoń" }
+      ]
     },
     {
       "id": "bozek", "category": "powstancy", "cemetery": "sienkiewicza", "number": 3,
@@ -78,7 +83,9 @@
       "bio": "Arkadiusz Bożek – działacz polskiej mniejszości na Śląsku Opolskim, polityk i publicysta. Podczas I powstania śląskiego wysadził most na Odrze. Odznaczony Śląskim Krzyżem Powstańczym i orderem Virtuti Militari.",
       "location": "Przy głównej alei, ok. 30 m na północ od kaplicy.",
       "lat": 50.249818, "lon": 19.020962,
-      "photos": [{ "file": "grob_bozek.webp", "caption": "Grób Arki Bożka" }]
+      "photos": [
+        { "file": "grob_bozek.webp", "caption": "Grób Arki Bożka" }
+      ]
     },
     {
       "id": "szklarski", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 4,
@@ -86,7 +93,10 @@
       "bio": "Autor powieści przygodowych dla młodzieży, przede wszystkim cyklu o przygodach Tomka Wilmowskiego, na którym wychowały się pokolenia czytelników. Mieszkał i tworzył w Katowicach.",
       "location": "Po wschodniej stronie głównej alei, na wysokości grobów Ligonia i Bożka.",
       "lat": 50.249740, "lon": 19.021053,
-      "photos": [{ "file": "grob_szklarski.webp", "caption": "Grób Alfreda Szklarskiego" }]
+      "photos": [
+        { "file": "grob_szklarski.webp", "caption": "Grób Alfreda Szklarskiego" },
+        { "file": "grob_szklarski_napis.webp", "caption": "Inskrypcja nagrobna" }
+      ]
     },
     {
       "id": "kilar", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 5,
@@ -94,7 +104,10 @@
       "bio": "Kompozytor muzyki symfonicznej i filmowej (m.in. „Ziemia obiecana”, „Dracula”, „Pianista”). Związany z Katowicami przez całe dorosłe życie, honorowy obywatel miasta.",
       "location": "Przy głównej alei, tuż na południe od muru przecinającego cmentarz.",
       "lat": 50.250282, "lon": 19.021052,
-      "photos": [{ "file": "grob_kilar.webp", "caption": "Grób Barbary i Wojciecha Kilarów" }]
+      "photos": [
+        { "file": "grob_kilar.webp", "caption": "Grób Barbary i Wojciecha Kilarów" },
+        { "file": "grob_kilar_napis.webp", "caption": "Tablica Wojciecha Kilara" }
+      ]
     },
     {
       "id": "steller", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 6,
@@ -102,7 +115,10 @@
       "bio": "Drzeworytnik, malarz i grafik, przez około 50 lat związany z Katowicami. Napis na nagrobku głosi, że „uwiecznił piękno ziemi śląskiej w swym plastycznym dziele”.",
       "location": "Południowa część cmentarza, przy alejce poprzecznej, na zachód od głównej alei.",
       "lat": 50.249146, "lon": 19.020638,
-      "photos": [{ "file": "grob_steller.webp", "caption": "Grób Pawła Stellera" }]
+      "photos": [
+        { "file": "grob_steller_napis.webp", "caption": "Napis na płycie: „Uwiecznił piękno ziemi śląskiej w swym plastycznym dziele”" },
+        { "file": "grob_steller.webp", "caption": "Płyta nagrobna Pawła Stellera" }
+      ]
     },
     {
       "id": "polanski", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 7,
@@ -110,7 +126,9 @@
       "bio": "Profesor zwyczajny, językoznawca i slawista, znawca języka połabskiego. Związany z Uniwersytetem Śląskim i Uniwersytetem Jagiellońskim, członek PAN i PAU, doktor honoris causa.",
       "location": "Południowo-zachodnia część cmentarza, blisko ul. Plebiscytowej.",
       "lat": 50.249106, "lon": 19.019995,
-      "photos": [{ "file": "grob_polanski.webp", "caption": "Grób prof. Kazimierza Polańskiego" }]
+      "photos": [
+        { "file": "grob_polanski.webp", "caption": "Grób prof. Kazimierza Polańskiego" }
+      ]
     },
     {
       "id": "biskupi", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 8,
@@ -120,7 +138,7 @@
       "lat": 50.249528, "lon": 19.019992,
       "photos": [
         { "file": "grob_biskupi_zganiacz.webp", "caption": "Grób ks. prał. Henryka Zganiacza i bp. Gerarda Bernackiego" },
-        { "file": "grob_biskupi_kurpas.webp", "caption": "Sąsiedni grób bp. Józefa Kurpasa" }
+        { "file": "grob_biskupi_kurpas.webp", "caption": "Sąsiedni grób – płyta bp. Józefa Kurpasa" }
       ]
     },
     {
@@ -128,21 +146,28 @@
       "name": "Kazimierz Kutz", "years": "1929–2018", "role": "Reżyser, senator",
       "bio": "Reżyser filmowy i teatralny, twórca śląskiego tryptyku („Sól ziemi czarnej”, „Perła w koronie”, „Paciorki jednego różańca”). Senator i wicemarszałek Senatu.",
       "location": "Przy głównej alei, tuż na północ od muru przecinającego cmentarz.",
-      "lat": 50.250492, "lon": 19.021024, "photos": []
+      "lat": 50.250492, "lon": 19.021024, "photos": [
+        { "file": "grob_kutz.webp", "caption": "Grób Kazimierza Kutza" }
+      ]
     },
     {
       "id": "kawalec", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 10,
       "name": "Jerzy „Kawa” Kawalec", "years": "1954–2003", "role": "Muzyk, basista",
       "bio": "Gitarzysta basowy z Katowic, muzyk zespołu Krzak, uważany za jednego z najlepszych basistów polskiego rocka i bluesa.",
       "location": "Północna część cmentarza, przy alejce poprzecznej, obok drewnianego krzyża.",
-      "lat": 50.251019, "lon": 19.021138, "photos": []
+      "lat": 50.251019, "lon": 19.021138, "photos": [
+        { "file": "grob_kawalec.webp", "caption": "Grób Jerzego „Kawy” Kawalca" }
+      ]
     },
     {
       "id": "cybulski", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 11,
       "name": "Zbigniew Cybulski", "years": "1927–1967", "role": "Aktor",
       "bio": "Jeden z najsłynniejszych polskich aktorów, nazywany „polskim Jamesem Deanem”. Niezapomniany Maciek Chełmicki z „Popiołu i diamentu” Andrzeja Wajdy.",
       "location": "Północna część cmentarza, przy głównej alei.",
-      "lat": 50.250695, "lon": 19.021244, "photos": []
+      "lat": 50.250695, "lon": 19.021244, "photos": [
+        { "file": "grob_cybulski.webp", "caption": "Płaskorzeźba na grobie Zbigniewa Cybulskiego" },
+        { "file": "grob_cybulski_plyta.webp", "caption": "Grób rodziny Cybulskich" }
+      ]
     },
     {
       "id": "bochenek", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 12,
@@ -150,14 +175,19 @@
       "bio": "Dziennikarka radiowa, senator i wicemarszałek Senatu VII kadencji. Zginęła w katastrofie lotniczej pod Smoleńskiem 10 kwietnia 2010 r.",
       "location": "Północna część cmentarza, na zachód od głównej alei.",
       "lat": 50.251151, "lon": 19.021190,
-      "photos": [{ "file": "grob_bochenek.webp", "caption": "Grób Krystyny Bochenek" }]
+      "photos": [
+        { "file": "grob_bochenek.webp", "caption": "Tablica Krystyny Bochenek" },
+        { "file": "grob_bochenek_calosc.webp", "caption": "Grób Krystyny Bochenek" }
+      ]
     },
     {
       "id": "dudagracz", "category": "zasluzeni", "cemetery": "sienkiewicza", "number": 13,
       "name": "Jerzy Duda-Gracz", "years": "1941–2004", "role": "Malarz",
       "bio": "Malarz, grafik i scenograf, profesor Akademii Sztuk Pięknych. Jeden z najbardziej rozpoznawalnych polskich malarzy drugiej połowy XX wieku.",
       "location": "Północno-zachodnia część cmentarza.",
-      "lat": 50.251124, "lon": 19.020579, "photos": []
+      "lat": 50.251124, "lon": 19.020579, "photos": [
+        { "file": "grob_dudagracz.webp", "caption": "Grób rodziny Duda-Gracz" }
+      ]
     },
     {
       "id": "hoppe", "category": "zasluzeni", "cemetery": "bogucice", "number": 1,
@@ -165,7 +195,10 @@
       "bio": "Organista i dyrygent chóru parafii św. Szczepana w Bogucicach od 1909 r., kompozytor muzyki kościelnej. Autor akompaniamentów organowych do śpiewnika „Droga do nieba”.",
       "location": "Zachodnia część cmentarza, przy alejce biegnącej od ul. Leopolda.",
       "lat": 50.270114, "lon": 19.042179,
-      "photos": [{ "file": "grob_hoppe.webp", "caption": "Grób Karola Hoppego" }]
+      "photos": [
+        { "file": "grob_hoppe.webp", "caption": "Tablica nagrobna prof. Karola Hoppego" },
+        { "file": "grob_hoppe_calosc.webp", "caption": "Grób Karola i Marty Hoppe" }
+      ]
     },
     {
       "id": "magik", "category": "zasluzeni", "cemetery": "bogucice", "number": 2,
@@ -173,7 +206,10 @@
       "bio": "Raper i autor tekstów, współzałożyciel zespołów Kaliber 44 i Paktofonika – jednej z najważniejszych postaci polskiego hip-hopu.",
       "location": "Zachodnia część cmentarza, przy alejce wzdłuż ul. Leopolda.",
       "lat": 50.270413, "lon": 19.042510,
-      "photos": [{ "file": "grob_luszcz.webp", "caption": "Grób Piotra Łuszcza „Magika”" }]
+      "photos": [
+        { "file": "grob_luszcz.webp", "caption": "Nagrobek Piotra Łuszcza „Magika”" },
+        { "file": "grob_luszcz_calosc.webp", "caption": "Grób Piotra Łuszcza" }
+      ]
     },
     {
       "id": "kus_lanuszny", "category": "powstancy", "cemetery": "bogucice", "number": 3,
@@ -181,7 +217,10 @@
       "bio": "Dwaj powstańcy polegli w 1921 r., upamiętnieni jako bohaterowie III powstania śląskiego. Bliźniacze nagrobki ufundowało społeczeństwo w 1998 r.",
       "location": "Zachodnia część cmentarza, przy alejce wzdłuż ul. Leopolda.",
       "lat": 50.270355, "lon": 19.042151,
-      "photos": [{ "file": "grob_kus_lanuszny.webp", "caption": "Groby Franciszka Kusia i Rudolfa Lanusznego" }]
+      "photos": [
+        { "file": "grob_kus_lanuszny.webp", "caption": "Nagrobki Rudolfa Lanusznego i Franciszka Kusia" },
+        { "file": "grob_kus_lanuszny_calosc.webp", "caption": "Bliźniacze groby powstańców" }
+      ]
     },
     {
       "id": "niemczyk", "category": "powstancy", "cemetery": "bogucice", "number": 4,
@@ -189,7 +228,10 @@
       "bio": "Ps. „Stein”. Komendant Katowic w okresie plebiscytu, w III powstaniu śląskim dowodził 3. Katowickim Pułkiem Piechoty. Kawaler orderu Virtuti Militari.",
       "location": "Zachodni kraniec cmentarza, przy murze od ul. Wróblewskiego.",
       "lat": 50.269949, "lon": 19.040672,
-      "photos": [{ "file": "grob_niemczyk.webp", "caption": "Grób Rudolfa Niemczyka" }]
+      "photos": [
+        { "file": "grob_niemczyk.webp", "caption": "Grób Rudolfa Niemczyka" },
+        { "file": "grob_niemczyk_plyta.webp", "caption": "Inskrypcja: „Bohaterski dowódca Katowickiego Pułku Powstańczego 1921”" }
+      ]
     },
     {
       "id": "stawowy", "category": "powstancy", "cemetery": "bogucice", "number": 5,
@@ -197,82 +239,110 @@
       "bio": "Dwaj powstańcy polegli w 1919 r., upamiętnieni jako bohaterowie I powstania śląskiego. Nagrobki ufundowało społeczeństwo w 1998 r.",
       "location": "Zachodni kraniec cmentarza, w pobliżu kościoła.",
       "lat": 50.269533, "lon": 19.040660,
-      "photos": [{ "file": "grob_stawowy.webp", "caption": "Groby Alojzego i Walentego Stawowych" }]
+      "photos": [
+        { "file": "grob_stawowy.webp", "caption": "Nagrobki Alojzego i Walentego Stawowych" },
+        { "file": "grob_stawowy_calosc.webp", "caption": "Bliźniacze groby powstańców" }
+      ]
     },
     {
       "id": "dabrowka_zbiorowy", "category": "powstancy", "cemetery": "dabrowka", "number": 1,
       "name": "Grób zbiorowy mieszkańców Dąbrówki Małej", "years": "1919–1921 · 1939–1945", "role": "Polegli w powstaniach i w wojnie",
-      "bio": "Pomnik i zbiorowa mogiła mieszkańców Dąbrówki Małej poległych w powstaniach śląskich i podczas II wojny światowej. Na płytach wyryto nazwiska poległych.",
+      "bio": "Pomnik z orłem i napisem „Non omnis moriar. Mieszkańcom Dąbrówki Małej poległym w powstaniach śląskich oraz w II wojnie światowej – mieszkańcy Katowic 1996”. Na tablicach wyryto nazwiska poległych.",
       "location": "Północna część cmentarza, przy alejce poprzecznej (pomnik poległych).",
       "lat": 50.275969, "lon": 19.065170,
-      "photos": [{ "file": "grob_dabrowka_zbiorowy.webp", "caption": "Pomnik poległych mieszkańców Dąbrówki Małej" }]
+      "photos": [
+        { "file": "grob_dabrowka_zbiorowy.webp", "caption": "Pomnik poległych mieszkańców Dąbrówki Małej" },
+        { "file": "grob_dabrowka_napis.webp", "caption": "Napis: „Non omnis moriar”" },
+        { "file": "grob_dabrowka_nazwiska.webp", "caption": "Tablica z nazwiskami poległych" }
+      ]
     },
     {
       "id": "janow_zbiorowy", "category": "powstancy", "cemetery": "janow", "number": 1,
       "name": "Grób zbiorowy mieszkańców Janowa", "years": "1919–1921", "role": "Polegli w powstaniach śląskich",
-      "bio": "Zbiorowy grób mieszkańców Janowa poległych w powstaniach śląskich.",
+      "bio": "Pomnik z napisem „Chwała powstańcom śląskim z Janowa poległym w 1919–1920–1921 roku. Cześć ich pamięci”. Na tablicy wyryto nazwiska poległych w każdym z trzech powstań.",
       "location": "Południowo-zachodnia część cmentarza, niedaleko wejścia od ul. Cmentarnej.",
-      "lat": 50.247687, "lon": 19.096109, "photos": []
+      "lat": 50.247687, "lon": 19.096109, "photos": [
+        { "file": "grob_janow_zbiorowy.webp", "caption": "Pomnik: „Chwała powstańcom śląskim z Janowa”" },
+        { "file": "grob_janow_calosc.webp", "caption": "Grób zbiorowy powstańców z Janowa" }
+      ]
     },
     {
       "id": "bracka_powstancy", "category": "powstancy", "cemetery": "bracka", "number": 1,
       "name": "Groby siedmiu powstańców śląskich", "years": "1919–1921", "role": "Powstańcy śląscy",
-      "bio": "Rząd grobów powstańców śląskich: Paweł Bronder, mjr Franciszek Górecki-Zagórnik, A. Musioł, Franciszek Rudek, Reinold Rudek, por. Józef Stuła i Władysław Szlif. Mjr Górecki-Zagórnik walczył we wszystkich trzech powstaniach i w kampanii wrześniowej 1939 r.; Józef Stuła (1905–1970) był członkiem POW i uczestnikiem II i III powstania. W 2023 r. groby oznaczono znakiem pamięci IPN.",
+      "bio": "Rząd grobów powstańców śląskich: Paweł Bronder, mjr Franciszek Górecki-Zagórnik, A. Musioł, Franciszek Rudek, Reinold Rudek, Józef Stuła i Władysław Szlif. Mjr Górecki-Zagórnik walczył we wszystkich trzech powstaniach i w kampanii wrześniowej 1939 r.; Józef Stuła (1905–1970) był członkiem POW i uczestnikiem II i III powstania. W 2023 r. groby oznaczono znakiem pamięci IPN.",
       "location": "Zachodnia część cmentarza, przy okrągłym placyku na skrzyżowaniu alejek.",
       "lat": 50.271088, "lon": 18.989569,
       "photos": [
         { "file": "grob_bracka_powstancy.webp", "caption": "Rząd grobów powstańców; na pierwszym planie grób mjr. Góreckiego-Zagórnika" },
+        { "file": "grob_bracka_gorecki.webp", "caption": "Nagrobek mjr. Franciszka Góreckiego-Zagórnika" },
         { "file": "grob_stula.webp", "caption": "Grób Józefa Stuły" }
       ]
     },
     {
       "id": "oszek", "category": "powstancy", "cemetery": "meteorologow", "number": 1,
       "name": "kpt. mar. Robert Oszek", "years": "1895–1938", "role": "Powstaniec śląski, oficer marynarki",
-      "bio": "Kapitan marynarki wojennej. W III powstaniu śląskim dowodził oddziałem szturmowym byłych marynarzy, wyposażonym w improwizowane samochody pancerne; walczył pod Górą św. Anny.",
+      "bio": "Kapitan marynarki wojennej, kawaler orderu Virtuti Militari. W III powstaniu śląskim w 1921 r. dowodził oddziałem szturmowym marynarzy, wyposażonym w improwizowane samochody pancerne; walczył pod Górą św. Anny.",
       "location": "Północna kwatera, na zachód od okrągłego placyku.",
-      "lat": 50.241384, "lon": 19.015072, "photos": []
+      "lat": 50.241384, "lon": 19.015072, "photos": [
+        { "file": "grob_oszek.webp", "caption": "Grób kpt. mar. Roberta Oszka" },
+        { "file": "grob_oszek_calosc.webp", "caption": "Grób z kotwicą w kwaterze żołnierskiej" }
+      ]
     },
     {
       "id": "gawrych", "category": "powstancy", "cemetery": "meteorologow", "number": 2,
       "name": "Józef Alojzy Gawrych", "years": "1891–1955", "role": "Oficer wywiadu, powstaniec",
       "bio": "Dziennikarz i oficer wywiadu, powstaniec wielkopolski. Kierował wywiadem Polskiego Komisariatu Plebiscytowego w Bytomiu. Odznaczony Śląskim Krzyżem Powstańczym.",
       "location": "Północna kwatera, na południowy wschód od okrągłego placyku.",
-      "lat": 50.241227, "lon": 19.015342, "photos": []
+      "lat": 50.241227, "lon": 19.015342, "photos": [
+        { "file": "grob_gawrych.webp", "caption": "Grób rodzinny Gawrychów i Laudańskich" },
+        { "file": "grob_gawrych_plyta.webp", "caption": "Płyta z inskrypcją Józefa Alojzego Gawrycha" }
+      ]
     },
     {
       "id": "mastalerz", "category": "powstancy", "cemetery": "meteorologow", "number": 3,
       "name": "Stanisław Mastalerz", "years": "1895–1959", "role": "Dowódca powstańczy",
       "bio": "Jeden z czołowych organizatorów POW Górnego Śląska i działacz „Sokoła”. W III powstaniu śląskim dowodził gliwickim pułkiem im. Stefana Batorego.",
       "location": "Północna kwatera, obok grobu J. A. Gawrycha.",
-      "lat": 50.241254, "lon": 19.015418, "photos": []
+      "lat": 50.241254, "lon": 19.015418, "photos": [
+        { "file": "grob_mastalerz.webp", "caption": "Grób Stanisława Mastalerza" },
+        { "file": "grob_mastalerz_calosc.webp", "caption": "Grób w kwaterze żołnierskiej" }
+      ]
     },
     {
       "id": "krawczyk", "category": "zasluzeni", "cemetery": "panewnicka", "number": 1,
       "name": "Bernard Krawczyk", "years": "1931–2018", "role": "Aktor",
-      "bio": "Aktor, przez większość kariery związany z Teatrem Śląskim w Katowicach. Znany z filmów Kazimierza Kutza, m.in. „Sól ziemi czarnej” i „Perła w koronie”.",
+      "bio": "Aktor, przez większość kariery związany z Teatrem Śląskim w Katowicach. Znany z filmów Kazimierza Kutza, m.in. „Sól ziemi czarnej” i „Perła w koronie”. Spoczywa razem z żoną, aktorką Lidią Krawczyk.",
       "location": "Kwatera E1, przy alejce od strony kwatery D2.",
-      "lat": 50.225205, "lon": 18.962140, "photos": []
+      "lat": 50.225205, "lon": 18.962140, "photos": [
+        { "file": "grob_krawczyk.webp", "caption": "Płyta Bernarda i Lidii Krawczyków" }
+      ]
     },
     {
       "id": "wielebski", "category": "zasluzeni", "cemetery": "panewnicka", "number": 2,
-      "name": "Nepomucen Wielebski", "years": "1876–1933", "role": "",
-      "bio": "",
+      "name": "Nepomucen Wielebski", "years": "1876–1933", "role": "Założyciel cmentarza w Panewnikach",
+      "bio": "Dyrektor, były naczelnik gminy i Urzędu Okręgowego w Ligocie, były radca miejski w Katowicach, syndyk apostolski klasztoru OO. Franciszkanów w Panewnikach. Odznaczony Krzyżem Papieskim „Pro Ecclesia et Pontifice”. Napis na tablicy głosi: „On ten cmentarz założył”.",
       "location": "Kwatera G3, przy kaplicy cmentarnej.",
-      "lat": 50.224623, "lon": 18.962192, "photos": []
+      "lat": 50.224623, "lon": 18.962192, "photos": [
+        { "file": "grob_wielebski.webp", "caption": "Grób Nepomucena Wielebskiego przy murze" }
+      ]
     },
     {
       "id": "blahut", "category": "zasluzeni", "cemetery": "panewnicka", "number": 3,
-      "name": "ppor. pil. Piotr Błahut", "years": "", "role": "Podporucznik pilot Wojska Polskiego",
-      "bio": "",
+      "name": "ppor. pil. Piotr Błahut", "years": "zm. 1963", "role": "Podporucznik pilot Wojska Polskiego",
+      "bio": "Podporucznik pilot Wojska Polskiego. Zginął śmiercią tragiczną 11 września 1963 r. w wieku 23 lat. Na tablicy widnieje napis „Cześć jego pamięci”.",
       "location": "Kwatera E8, przy alejce zachodniej.",
-      "lat": 50.224960, "lon": 18.961095, "photos": []
+      "lat": 50.224960, "lon": 18.961095, "photos": [
+        { "file": "grob_blahut.webp", "caption": "Grób ppor. pil. Piotra Błahuta" }
+      ]
     },
     {
       "id": "szabelski", "category": "zasluzeni", "cemetery": "panewnicka", "number": 4,
       "name": "Bolesław Szabelski", "years": "1896–1979", "role": "Kompozytor, organista",
       "bio": "Kompozytor i organista, uczeń Karola Szymanowskiego, profesor katowickiej Akademii Muzycznej i nauczyciel Henryka Mikołaja Góreckiego.",
       "location": "Na granicy kwater E4 i E8.",
-      "lat": 50.225217, "lon": 18.961276, "photos": []
+      "lat": 50.225217, "lon": 18.961276, "photos": [
+        { "file": "grob_szabelski.webp", "caption": "Płyta Bolesława i Ireny Szabelskich" }
+      ]
     }
   ]
 }

@@ -50,13 +50,13 @@ Wszystkie dane znajdują się w jednym pliku: [`app/src/main/assets/graves.json`
 | `lat`, `lon` | współrzędne GPS grobu |
 | `photos` | lista zdjęć; pierwsze jest zdjęciem głównym |
 
-**Nowe zdjęcie:** zapisz je jako `.webp` lub `.jpg` (dłuższy bok ok. 1280 px) w folderze [`app/src/main/assets/photos/`](app/src/main/assets/photos). Następnie dopisz je do grobu, np.:
+**Nowe zdjęcie:** zapisz oryginał w folderze `zdjecia/` jako `grob_<nazwa>.jpg` i dopisz go w skrypcie [`tools/process_photos.py`](tools/process_photos.py) razem z kadrem. Skrypt przycina zdjęcie do proporcji 4:3 tak, żeby płyta z imieniem i nazwiskiem była na środku, zmniejsza je i zapisuje w [`app/src/main/assets/photos/`](app/src/main/assets/photos). Polecenie `python tools/process_photos.py --review` tworzy dodatkowo arkusz podglądu wszystkich kadrów. Na koniec dopisz zdjęcie do grobu w `graves.json`, np.:
 
 ```json
 "photos": [{ "file": "grob_kutz.webp", "caption": "Grób Kazimierza Kutza" }]
 ```
 
-Skrypt [`tools/process_photos.py`](tools/process_photos.py) automatycznie zmniejsza zdjęcia do właściwego rozmiaru.
+**Nazwiska, daty i tytuły podajemy wyłącznie według napisów na nagrobkach.**
 
 ## 4. (Opcjonalnie) Wspólny klucz podpisu, żeby aktualizacje instalowały się bez odinstalowywania
 
@@ -64,26 +64,10 @@ Dodaj w **Settings → Secrets → Actions** cztery sekrety: `KEYSTORE_BASE64` (
 
 ---
 
-## Do weryfikacji: rozbieżności w materiałach
-
-Podczas zestawiania map, Briefu i zdjęć nagrobków wyszły następujące różnice. W aplikacji zastosowano wersję z nagrobka lub ze źródeł.
-
-| Mapa / Brief | Na nagrobku / w źródłach | Zastosowano |
-|---|---|---|
-| „Stefan Steller” | **Paweł Steller** (1895–1974), grafik | Paweł |
-| „Jerzy Polański” | **prof. Kazimierz Polański** (1929–2009) | Kazimierz |
-| „Jan »Kawa« Kawalec” | **Jerzy „Kawa” Kawalec** (1954–2003), basista | Jerzy |
-| „Bp Henryk Zganiacz” | **ks. prał.** Henryk Zganiacz; w tym grobie spoczywa też **bp Gerard Bernacki** | oba nazwiska |
-| Brief: „p.por. Józef Skuła” | tabliczka: **Józef Stuła** (1905–1970) | Stuła |
-| Brief: „kpt. Józef Oszek” | DXF i źródła: **kpt. mar. Robert Oszek** | Robert |
-
-Brakuje jeszcze opisów dla **Nepomucena Wielebskiego** i **ppor. pil. Piotra Błahuta** (Panewniki). Nie udało się ich potwierdzić w źródłach.
-
-Groby bez zdjęć, w których wyświetla się „Zdjęcie wkrótce”: Górecki, Ligoń, Kutz, Kawalec, Cybulski, Duda-Gracz, grób zbiorowy w Janowie, Oszek, Gawrych, Mastalerz, Krawczyk, Wielebski, Błahut i Szabelski.
-
 ## Dla programistów
 
 - Kotlin, Jetpack Compose (Material 3), Maps Compose, Coil, kotlinx.serialization.
 - `minSdk 26`, `targetSdk 35`. Budowanie: `./gradlew assembleDebug`. Klucz map podaje się w `local.properties` jako `MAPS_API_KEY=...` albo w zmiennej środowiskowej.
 - Klucz map jest w `keys.properties` (sekret `MAPS_API_KEY` w GitHub Actions ma pierwszeństwo).
-- Pliki źródłowe (DXF, Brief, oryginalne zdjęcia) nie trafiają do repozytorium (`.gitignore`). Narzędzie do zdjęć: `tools/process_photos.py`.
+- Pliki źródłowe (DXF, Brief, oryginalne zdjęcia w `zdjecia/`) nie trafiają do repozytorium (`.gitignore`). Narzędzie do zdjęć: `tools/process_photos.py`.
+- Ikona aplikacji to wektor [`ic_launcher_foreground.xml`](app/src/main/res/drawable/ic_launcher_foreground.xml) na granatowym tle. Generuje go skrypt [`tools/logo/design.py`](tools/logo/design.py); pierwotny szkic autora to `tools/logo/projekt_autora.png`.
