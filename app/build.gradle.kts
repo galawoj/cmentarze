@@ -25,12 +25,12 @@ val keystoreFile = rootProject.file("keystore/release.jks")
 
 android {
     namespace = "pl.katowickiecmentarze"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "pl.katowickiecmentarze"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1)
         versionName = "1.0." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
         manifestPlaceholders["MAPS_API_KEY"] = mapsApiKey

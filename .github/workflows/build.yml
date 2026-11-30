@@ -39,20 +39,24 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon assembleRelease
+          ./gradlew --no-daemon assembleRelease bundleRelease
           cp app/build/outputs/apk/release/app-release.apk KatowickieCmentarze.apk
+          # Plik .aab dla Google Play – tylko gdy jest prawdziwy klucz podpisu (bez niego Google go nie przyjmie)
+          if [ -f keystore/release.jks ]; then
+            cp app/build/outputs/bundle/release/app-release.aab KatowickieCmentarze-GooglePlay.aab
+          fi
 
       - uses: actions/upload-artifact@v4
         with:
           name: KatowickieCmentarze-apk
-          path: KatowickieCmentarze.apk
+          path: KatowickieCmentarze*.a*
 
       - name: Opublikuj jako wydanie „najnowsza”
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete najnowsza --yes --cleanup-tag || true
-          gh release create najnowsza KatowickieCmentarze.apk \
+          gh release create najnowsza KatowickieCmentarze.apk $(ls KatowickieCmentarze-GooglePlay.aab 2>/dev/null) \
             --title "Katowickie Cmentarze – wersja ${{ github.run_number }}" \
-            --notes "Automatycznie zbudowana wersja z commita ${{ github.sha }}. Pobierz plik KatowickieCmentarze.apk na telefon i zainstaluj." \
+            --notes "Automatycznie zbudowana wersja z commita ${{ github.sha }}. Pobierz plik KatowickieCmentarze.apk na telefon i zainstaluj. Plik KatowickieCmentarze-GooglePlay.aab służy do wgrania w Google Play Console." \
             --latest

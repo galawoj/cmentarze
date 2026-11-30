@@ -58,9 +58,11 @@ Wszystkie dane znajdują się w jednym pliku: [`app/src/main/assets/graves.json`
 
 **Nazwiska, daty i tytuły podajemy wyłącznie według napisów na nagrobkach.**
 
-## 4. (Opcjonalnie) Wspólny klucz podpisu, żeby aktualizacje instalowały się bez odinstalowywania
+## 4. Klucz podpisu i Google Play
 
-Dodaj w **Settings → Secrets → Actions** cztery sekrety: `KEYSTORE_BASE64` (plik `.jks` zakodowany w base64), `KEYSTORE_PASSWORD`, `KEY_ALIAS` i `KEY_PASSWORD`. Kolejne wersje będą wtedy podpisywane tym samym kluczem.
+Dodaj w **Settings → Secrets → Actions** cztery sekrety: `KEYSTORE_BASE64` (plik `.jks` zakodowany w base64), `KEYSTORE_PASSWORD`, `KEY_ALIAS` i `KEY_PASSWORD`. Kolejne wersje będą wtedy podpisywane tym samym kluczem, a GitHub zbuduje też plik `.aab` dla Google Play.
+
+Publikacja w sklepie krok po kroku: [`GOOGLE_PLAY.md`](GOOGLE_PLAY.md).
 
 ---
 
