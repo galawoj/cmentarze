@@ -12,6 +12,7 @@ Użycie:
 Nowe zdjęcie: zapisz oryginał jako zdjecia/<slug>.jpg, dopisz go poniżej i do graves.json.
 Kadr: (cx, cy, w) – środek kadru i jego szerokość jako ułamek szerokości zdjęcia (0–1),
 po obróceniu wg EXIF. None = całe zdjęcie przycięte do 4:3 od środka.
+'caly' = zdjęcie bez przycinania (np. cały grób z daleka w pionie).
 """
 import os
 import sys
@@ -31,7 +32,7 @@ PHOTOS = {
     'grob_bozek':              ((0.50, 0.30, 1.00), 'DSCF0701.JPG'),
     'grob_szklarski':          ((0.55, 0.50, 0.92), 'DSCF0709.JPG'),
     'grob_szklarski_napis':    (None,               'DSCF0706.JPG'),
-    'grob_kilar':              ((0.50, 0.60, 1.00), 'DSCF0713.JPG'),
+    'grob_kilar':              ('caly',             'brief_kilar.jpg (zdjęcie z Briefu)'),
     'grob_kilar_napis':        (None,               'DSCF0714.JPG'),
     'grob_steller':            ((0.55, 0.80, 1.00), 'DSCF0746.JPG'),
     'grob_steller_napis':      (None,               'DSCF0749.JPG'),
@@ -85,6 +86,8 @@ ARCHIVE_ONLY = {'grob_bogucice_zolnierze_1939'}
 
 def crop(im, spec):
     W, H = im.size
+    if spec == 'caly':
+        return im
     if spec is None:
         cx, cy = 0.5, 0.5
         cw = min(W, H * ASPECT)
