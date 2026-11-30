@@ -233,7 +233,7 @@ fun AboutFooter(modifier: Modifier = Modifier) {
             }
             Spacer(Modifier.width(6.dp))
             FooterLink("@$AUTHOR_INSTAGRAM", onClick = { openInstagram(context) }) {
-                InstagramGlyph(Palette.CandleSoft, Modifier.size(13.dp))
+                InstagramGlyph(Modifier.size(15.dp))
             }
         }
     }
@@ -254,22 +254,40 @@ private fun FooterLink(text: String, onClick: () -> Unit, icon: @Composable () -
     }
 }
 
-/** Jednokolorowy znak Instagrama: zaokrąglony kwadrat, obiektyw i kropka. */
+private val InstagramGradient = arrayOf(
+    0.00f to Color(0xFFFFD600),
+    0.25f to Color(0xFFFF7A00),
+    0.50f to Color(0xFFFF0069),
+    0.75f to Color(0xFFD300C5),
+    1.00f to Color(0xFF7638FA),
+)
+
+/** Znak Instagrama w oficjalnych proporcjach (siatka 24×24) z firmowym gradientem – link do profilu autora. */
 @Composable
-fun InstagramGlyph(color: Color, modifier: Modifier = Modifier) {
+fun InstagramGlyph(modifier: Modifier = Modifier) {
     Canvas(modifier) {
-        val s = size.minDimension
-        val stroke = androidx.compose.ui.graphics.drawscope.Stroke(width = s * 0.1f)
-        val inset = s * 0.05f
-        drawRoundRect(
-            color,
-            topLeft = Offset(inset, inset),
-            size = androidx.compose.ui.geometry.Size(s - 2 * inset, s - 2 * inset),
-            cornerRadius = androidx.compose.ui.geometry.CornerRadius(s * 0.28f),
-            style = stroke,
+        val u = size.minDimension / 24f
+        fun rr(a: Float, b: Float, r: Float) = androidx.compose.ui.geometry.RoundRect(
+            a * u, a * u, b * u, b * u, androidx.compose.ui.geometry.CornerRadius(r * u),
         )
-        drawCircle(color, radius = s * 0.21f, center = Offset(s / 2, s / 2), style = stroke)
-        drawCircle(color, radius = s * 0.06f, center = Offset(s * 0.74f, s * 0.26f))
+        fun oval(cx: Float, cy: Float, r: Float) =
+            androidx.compose.ui.geometry.Rect(Offset(cx * u, cy * u), r * u)
+        val glyph = Path().apply {
+            fillType = androidx.compose.ui.graphics.PathFillType.EvenOdd
+            addRoundRect(rr(0.9f, 23.1f, 6.4f))     // ramka
+            addRoundRect(rr(3.05f, 20.95f, 4.4f))
+            addOval(oval(12f, 12f, 6.15f))           // obiektyw
+            addOval(oval(12f, 12f, 4.0f))
+            addOval(oval(18.4f, 5.6f, 1.44f))        // kropka
+        }
+        drawPath(
+            glyph,
+            Brush.radialGradient(
+                *InstagramGradient,
+                center = Offset(0.25f * 24 * u, 1.05f * 24 * u),
+                radius = 1.25f * 24 * u,
+            ),
+        )
     }
 }
 
