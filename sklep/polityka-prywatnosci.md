@@ -1,8 +1,8 @@
-# Polityka prywatności aplikacji „Katowickie Cmentarze”
+# Polityka prywatności aplikacji „Katowickie cmentarze”
 
 Obowiązuje od 30 listopada 2026 r.
 
-Aplikację „Katowickie Cmentarze” przygotował Wojciech Galas (kontakt: galawoj@gmail.com). Jest bezpłatna i nie zawiera reklam.
+Aplikację „Katowickie cmentarze” przygotował Wojciech Galas (kontakt: galawoj@gmail.com). Jest bezpłatna i nie zawiera reklam.
 
 ## Jakie dane zbiera autor aplikacji
 

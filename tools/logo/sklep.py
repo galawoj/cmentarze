@@ -44,7 +44,7 @@ g.paste(mon, (-10, -40), mon)
 d = ImageDraw.Draw(g)
 serif = ['georgiab.ttf', 'georgia.ttf', 'timesbd.ttf']
 d.text((500, 150), 'Katowickie', font=font(serif, 66), fill=GOLD)
-d.text((500, 225), 'Cmentarze', font=font(serif, 66), fill=GOLD)
+d.text((500, 225), 'cmentarze', font=font(serif, 66), fill=GOLD)
 d.line([(502, 318), (640, 318)], fill='#7E6440', width=2)
 sub = font(['segoeui.ttf', 'arial.ttf'], 26)
 d.text((500, 340), 'Groby powstańców śląskich', font=sub, fill='#C9C4B8')

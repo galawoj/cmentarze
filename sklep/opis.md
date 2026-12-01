@@ -5,7 +5,7 @@ Skopiuj je do Play Console → **Rozwój → Strona w Google Play → Główna s
 ## Nazwa aplikacji (maks. 30 znaków)
 
 ```
-Katowickie Cmentarze
+Katowickie cmentarze
 ```
 
 ## Krótki opis (maks. 80 znaków)
@@ -17,7 +17,7 @@ Mapa grobów powstańców śląskich i zasłużonych Katowiczan. Z nawigacją do
 ## Pełny opis (maks. 4000 znaków)
 
 ```
-Katowickie Cmentarze to przewodnik po miejscach pamięci w Katowicach. Pomaga odnaleźć groby uczestników powstań śląskich oraz osób zasłużonych dla miasta i regionu: kompozytorów, pisarzy, aktorów, reżyserów, muzyków i społeczników.
+Katowickie cmentarze to przewodnik po miejscach pamięci w Katowicach. Pomaga odnaleźć groby uczestników powstań śląskich oraz osób zasłużonych dla miasta i regionu: kompozytorów, pisarzy, aktorów, reżyserów, muzyków i społeczników.
 
 Na mapie każdego cmentarza groby są ponumerowane, a legenda pokazuje, kto gdzie spoczywa. Położenie grobów zostało dokładnie naniesione, z dokładnością do kilku metrów. Po dotknięciu pinezki zobaczysz zdjęcie nagrobka. Przycisk „Prowadź” uruchamia nawigację pieszą w Google Maps prosto do grobu.
 

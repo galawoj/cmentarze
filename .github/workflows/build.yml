@@ -57,6 +57,6 @@ jobs:
         run: |
           gh release delete najnowsza --yes --cleanup-tag || true
           gh release create najnowsza KatowickieCmentarze.apk $(ls KatowickieCmentarze-GooglePlay.aab 2>/dev/null) \
-            --title "Katowickie Cmentarze – wersja ${{ github.run_number }}" \
+            --title "Katowickie cmentarze – wersja ${{ github.run_number }}" \
             --notes "Automatycznie zbudowana wersja z commita ${{ github.sha }}. Pobierz plik KatowickieCmentarze.apk na telefon i zainstaluj. Plik KatowickieCmentarze-GooglePlay.aab służy do wgrania w Google Play Console." \
             --latest

@@ -59,7 +59,7 @@ fun CemeteriesScreen(data: AppData, onOpen: (Cemetery) -> Unit) {
         item {
             Spacer(Modifier.height(28.dp))
             ScreenHeader(
-                overline = "Katowickie Cmentarze",
+                overline = "Katowickie cmentarze",
                 title = "Cmentarze",
                 subtitle = "Wybierz cmentarz, aby zobaczyć mapę z zaznaczonymi grobami i legendą",
             )

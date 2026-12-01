@@ -1,4 +1,4 @@
-# Katowickie Cmentarze
+# Katowickie cmentarze
 
 Aplikacja na Androida, która pomaga odnaleźć groby znanych Katowiczan i osób związanych ze Śląskiem.
 

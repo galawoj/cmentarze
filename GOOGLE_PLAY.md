@@ -46,7 +46,7 @@ Google wymaga linku do polityki prywatności. Repozytorium jest prywatne, więc 
 
 Gdy Google zweryfikuje Twoje dokumenty, wejdź na **https://play.google.com/console** → **Utwórz aplikację**:
 
-- Nazwa aplikacji: `Katowickie Cmentarze`
+- Nazwa aplikacji: `Katowickie cmentarze`
 - Język domyślny: **polski – pl-PL**
 - Aplikacja czy gra: **Aplikacja**
 - Bezpłatna czy płatna: **Bezpłatna** (tego nie da się później zmienić na płatną)

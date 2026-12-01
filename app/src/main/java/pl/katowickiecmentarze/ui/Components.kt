@@ -217,7 +217,7 @@ fun AboutFooter(modifier: Modifier = Modifier) {
         Ornament(Modifier.width(140.dp), color = Palette.Line)
         Spacer(Modifier.height(14.dp))
         Text(
-            "Katowickie Cmentarze · wersja ${pl.katowickiecmentarze.BuildConfig.VERSION_NAME}",
+            "Katowickie cmentarze · wersja ${pl.katowickiecmentarze.BuildConfig.VERSION_NAME}",
             style = MaterialTheme.typography.labelSmall,
             color = Palette.StoneMuted.copy(alpha = 0.7f),
         )
@@ -289,7 +289,7 @@ fun openInstagram(context: Context) {
 /** Otwiera aplikację pocztową z wiadomością do autora. */
 fun writeToAuthor(context: Context) {
     val mail = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$AUTHOR_EMAIL"))
-        .putExtra(Intent.EXTRA_SUBJECT, "Katowickie Cmentarze")
+        .putExtra(Intent.EXTRA_SUBJECT, "Katowickie cmentarze")
     try {
         context.startActivity(mail)
     } catch (e: ActivityNotFoundException) {

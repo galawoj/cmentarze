@@ -83,7 +83,7 @@ fun GraveListScreen(
         item {
             Spacer(Modifier.height(28.dp))
             ScreenHeader(
-                overline = "Katowickie Cmentarze",
+                overline = "Katowickie cmentarze",
                 title = category.title,
                 subtitle = category.subtitle,
             )
