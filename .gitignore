@@ -22,3 +22,6 @@ zdjecia/
 # Podgląd kadrów generowany przez tools/process_photos.py --review
 tools/podglad_kadrow.jpg
 __pycache__/
+
+# Klucz Google Maps – tylko lokalnie; na GitHubie jest sekret MAPS_API_KEY
+keys.properties

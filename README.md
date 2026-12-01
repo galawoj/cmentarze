@@ -70,6 +70,6 @@ Publikacja w sklepie krok po kroku: [`GOOGLE_PLAY.md`](GOOGLE_PLAY.md).
 
 - Kotlin, Jetpack Compose (Material 3), Maps Compose, Coil, kotlinx.serialization.
 - `minSdk 26`, `targetSdk 35`. Budowanie: `./gradlew assembleDebug`. Klucz map podaje się w `local.properties` jako `MAPS_API_KEY=...` albo w zmiennej środowiskowej.
-- Klucz map jest w `keys.properties` (sekret `MAPS_API_KEY` w GitHub Actions ma pierwszeństwo).
+- Klucz map: na GitHubie sekret `MAPS_API_KEY` (wymagany – bez niego budowanie się zatrzyma); lokalnie plik `keys.properties` (`MAPS_API_KEY=...`), który nie trafia do repozytorium.
 - Pliki źródłowe (DXF, Brief, oryginalne zdjęcia w `zdjecia/`) nie trafiają do repozytorium (`.gitignore`). Narzędzie do zdjęć: `tools/process_photos.py`.
 - Ikona aplikacji to wektor [`ic_launcher_foreground.xml`](app/src/main/res/drawable/ic_launcher_foreground.xml) na granatowym tle. Generuje go skrypt [`tools/logo/design.py`](tools/logo/design.py); pierwotny szkic autora to `tools/logo/projekt_autora.png`.
