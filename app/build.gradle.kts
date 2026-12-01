@@ -50,7 +50,9 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            // R8: zmniejsza i optymalizuje kod (wymóg Google Play); plik mapowania trafia do .aab automatycznie
+            isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             signingConfig = signingConfigs.findByName("shared") ?: signingConfigs.getByName("debug")
         }
@@ -87,6 +89,9 @@ dependencies {
     implementation("com.google.maps.android:maps-compose:6.4.1")
     implementation("com.google.android.gms:play-services-maps:19.0.0")
     implementation("com.google.android.gms:play-services-location:21.3.0")
+
+    // Mapy Google wciągają przestarzały androidx.fragment 1.1.0 – wymuszamy aktualną wersję
+    implementation("androidx.fragment:fragment-ktx:1.8.5")
 
     implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
