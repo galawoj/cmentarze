@@ -205,6 +205,7 @@ fun InfoBanner(text: String, modifier: Modifier = Modifier) {
 const val AUTHOR_NAME = "Wojciech Galas"
 const val AUTHOR_EMAIL = "galawoj@gmail.com"
 const val AUTHOR_INSTAGRAM = "galaswojciech"
+const val PRIVACY_POLICY_URL = "https://gist.github.com/galawoj/e4a2b305fcd404bd9642abbc493064c3"
 
 /** Dyskretna stopka z informacją o autorze – na samym dole listy cmentarzy. */
 @Composable
@@ -236,6 +237,15 @@ fun AboutFooter(modifier: Modifier = Modifier) {
                 InstagramGlyph(Palette.CandleSoft, Modifier.size(14.dp))
             }
         }
+        Text(
+            "Polityka prywatności",
+            style = MaterialTheme.typography.labelSmall,
+            color = Palette.StoneMuted.copy(alpha = 0.7f),
+            modifier = Modifier
+                .clip(RoundedCornerShape(6.dp))
+                .clickable { openUrl(context, PRIVACY_POLICY_URL) }
+                .padding(horizontal = 6.dp, vertical = 4.dp),
+        )
     }
 }
 
@@ -277,12 +287,14 @@ fun InstagramGlyph(color: Color, modifier: Modifier = Modifier) {
 }
 
 /** Otwiera profil autora na Instagramie (aplikacja Instagram albo przeglądarka). */
-fun openInstagram(context: Context) {
-    val url = Uri.parse("https://www.instagram.com/$AUTHOR_INSTAGRAM/")
+fun openInstagram(context: Context) = openUrl(context, "https://www.instagram.com/$AUTHOR_INSTAGRAM/")
+
+/** Otwiera adres w przeglądarce (albo w aplikacji, która go obsługuje). */
+fun openUrl(context: Context, url: String) {
     try {
-        context.startActivity(Intent(Intent.ACTION_VIEW, url))
+        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
     } catch (e: ActivityNotFoundException) {
-        // brak przeglądarki – nazwa profilu i tak jest widoczna
+        // brak przeglądarki – nic nie robimy
     }
 }
 

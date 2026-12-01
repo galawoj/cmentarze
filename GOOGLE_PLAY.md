@@ -58,7 +58,7 @@ Na panelu aplikacji jest lista zadań. Odpowiedzi:
 
 | zadanie | odpowiedź |
 |---|---|
-| **Polityka prywatności** | link z kroku 2 |
+| **Polityka prywatności** | https://gist.github.com/galawoj/e4a2b305fcd404bd9642abbc493064c3 (link jest też w stopce aplikacji) |
 | **Dostęp do aplikacji** | „Wszystkie funkcje są dostępne bez specjalnych uprawnień” |
 | **Reklamy** | „Nie, aplikacja nie zawiera reklam” |
 | **Ocena treści** | e-mail: galawoj@gmail.com; kategoria: **„Wszystkie inne typy aplikacji”**; na wszystkie pytania (przemoc, seks, hazard, wulgaryzmy, treści generowane przez użytkowników, udostępnianie lokalizacji innym użytkownikom, zakupy cyfrowe) odpowiedz **Nie** |
