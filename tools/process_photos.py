@@ -53,13 +53,13 @@ PHOTOS = {
     'grob_luszcz_calosc':      ((0.50, 0.30, 1.00), 'IMG_1048.JPG'),
     'grob_kus_lanuszny':       ((0.50, 0.63, 1.00), 'DSCF0818.JPG'),
     'grob_kus_lanuszny_calosc': ((0.50, 0.50, 0.90), 'IMG_1036.JPG'),
-    'grob_niemczyk':           ((0.50, 0.45, 0.80), 'IMG_1064.JPG'),
+    'grob_niemczyk':           (None,               'grob_niemczyk_new.JPG'),
     'grob_niemczyk_plyta':     (None,               'DSCF0844.JPG'),
     'grob_stawowy':            (None,               'DSCF0860.JPG'),
     'grob_stawowy_calosc':     ((0.50, 0.50, 0.90), 'IMG_1075.JPG'),
     'grob_bogucice_zolnierze_1939': (None,          'IMG_1055.JPG'),   # tylko archiwum (nie ma na mapach)
     # --- Dąbrówka Mała, Janów ---
-    'grob_dabrowka_zbiorowy':  ((0.50, 0.50, 0.85), 'IMG_1146.JPG'),
+    'grob_dabrowka_zbiorowy':  (None,               'grob_dabrowka_zbiorowy_new.JPG'),
     'grob_dabrowka_napis':     ((0.50, 0.55, 1.00), 'IMG_1135.JPG'),
     'grob_dabrowka_nazwiska':  (None,               'IMG_1137.JPG'),
     'grob_janow_zbiorowy':     ((0.50, 0.55, 0.80), 'IMG_1169.JPG'),
