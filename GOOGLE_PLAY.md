@@ -131,45 +131,10 @@ Odpowiedź przychodzi e-mailem, zwykle w ciągu 7 dni.
 
 ---
 
-## Jak zaktualizować aplikację (nowa wersja)
+## Później: nowe wersje
 
-**1. Pobierz nowy plik z GitHuba**
-- Po wysłaniu zmian na GitHub odczekaj około 5 minut.
-- Otwórz **https://github.com/galawoj/cmentarze/releases/latest**. W tytule powinien być nowy numer, np. „wersja 23”.
-- Pobierz plik **`KatowickieCmentarze-GooglePlay.aab`**.
-
-**2. Utwórz nową wersję w Play Console**
-- Wejdź na **https://play.google.com/console** i wybierz aplikację „Katowickie cmentarze”.
-- Z lewego menu wybierz ścieżkę:
-  - teraz, w czasie testów: **Testowanie i publikowanie → Testowanie → Test zamknięty → Zarządzaj ścieżką** (Alpha);
-  - po publikacji dla wszystkich: **Testowanie i publikowanie → Produkcja**.
-- Kliknij **Utwórz nową wersję**.
-
-**3. Wgraj plik**
-- Przeciągnij pobrany plik `.aab` do pola **App bundle** albo kliknij **Prześlij**.
-- Poprzednią wersję w sekcji **„Nieuwzględnione”** zostaw. **Nie klikaj „Uwzględnij”.** Nowa wersja ją zastępuje.
-- Jeśli pojawi się błąd **„Kod wersji … jest już w użyciu”**, ten plik był już wgrany. Pobierz najnowszy z GitHuba albo kliknij **Dodaj z biblioteki** i wybierz najwyższy numer.
-
-**4. Opisz zmiany**
-- **Nazwa wersji:** zostaw podpowiedź, np. `23 (1.0.23)`.
-- **Informacje o wersji:** wpisz krótko, co się zmieniło. Znaczniki `<pl-PL>` i `</pl-PL>` zostaw:
-  ```
-  <pl-PL>
-  Nowe zdjęcia grobów. Drobne poprawki.
-  </pl-PL>
-  ```
-
-**5. Opublikuj**
-- Kliknij **Dalej**.
-- Ostrzeżenie o **„symbolach na potrzeby debugowania”** zignoruj. Dotyczy gotowych bibliotek i nie blokuje publikacji.
-- Kliknij **Zapisz i opublikuj** (albo **Rozpocznij wdrażanie**).
-- Wejdź w **Przegląd publikowanych zmian** (w menu po lewej). Jeśli są tam zmiany do wysłania, kliknij **Wyślij zmiany do sprawdzenia**.
-
-**6. Poczekaj**
-- Google sprawdza każdą wersję. Zwykle trwa to od kilku godzin do 1–2 dni, a status widać w **Przeglądzie publikowanych zmian**.
-- Po zatwierdzeniu telefony same zainstalują aktualizację, zwykle w ciągu doby (najczęściej w nocy, na Wi-Fi). Nie wyświetlą przy tym powiadomienia.
-- Żeby zaktualizować od razu: **Sklep Play → Twoje zdjęcie (prawy górny róg) → Zarządzaj aplikacjami i urządzeniem → Dostępne aktualizacje → Aktualizuj**.
-- Numer zainstalowanej wersji widać w stopce aplikacji, np. „1.0.23”.
+1. Wprowadzamy zmiany i wysyłamy je na GitHub. GitHub sam buduje nowy plik `.aab` z wyższym numerem wersji.
+2. W Play Console: **Produkcja → Utwórz wersję** → wgraj nowy `.aab` → wdrażanie.
 
 ## Dobrze wiedzieć
 
