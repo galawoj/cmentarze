@@ -10,6 +10,9 @@ Użycie:
     python tools/process_photos.py --review   # dodatkowo arkusz podglądu kadrów (tools/podglad_kadrow.jpg)
 
 Nowe zdjęcie: zapisz oryginał jako zdjecia/<slug>.jpg, dopisz go poniżej i do graves.json.
+Schemat: każdy grób ma dwa zdjęcia – główne to ZBLIŻENIE na napis (widać je w małych okienkach
+na liście i na mapie), drugie (<slug>_calosc) to widok Z DALEKA na cały grób z płytą (tylko w galerii).
+
 Kadr: (cx, cy, w) – środek kadru i jego szerokość jako ułamek szerokości zdjęcia (0–1),
 po obróceniu wg EXIF. None = całe zdjęcie przycięte do 4:3 od środka.
 'caly' = zdjęcie bez przycinania (np. cały grób z daleka w pionie).
@@ -22,6 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'zdjecia')
 OUT = os.path.join(ROOT, 'app', 'src', 'main', 'assets', 'photos')
 ASPECT = 4 / 3
+GALLERY = 4 / 3.4   # kształt galerii na ekranie grobu – dla zdjęć „z daleka”, żeby zmieścił się cały grób
 
 # slug: (kadr, nazwa oryginalnego pliku z aparatu – dla porządku)
 PHOTOS = {
@@ -40,8 +44,8 @@ PHOTOS = {
     'grob_biskupi_zganiacz':   ((0.50, 0.40, 1.00), 'DSCF0675.JPG'),
     'grob_biskupi_kurpas':     ((0.50, 0.70, 1.00), 'DSCF0679.JPG'),
     'grob_kutz':               ((0.50, 0.38, 1.00), 'DSCF0722.JPG'),
-    'grob_kawalec':            ((0.50, 0.47, 1.00), 'Kawalec_new.JPG'),
-    'grob_kawalec_napis':      ((0.50, 0.30, 1.00), 'DSCF0734.JPG'),
+    'grob_kawalec':            ((0.33, 0.43, 0.70), 'Kawalec_new.JPG'),          # zbliżenie na napis
+    'grob_kawalec_calosc':     ((0.50, 0.59, 1.00, GALLERY), 'Kawalec_new.JPG'), # cały grób z płytą
     'grob_cybulski':           ((0.50, 0.56, 1.00), 'DSCF0731.JPG'),
     'grob_cybulski_plyta':     ((0.50, 0.55, 0.90), 'DSCF0726.JPG'),
     'grob_bochenek':           (None,               'DSCF0742.JPG'),
@@ -90,22 +94,26 @@ def crop(im, spec):
     if spec == 'caly':
         return im
     if spec is None:
-        cx, cy = 0.5, 0.5
-        cw = min(W, H * ASPECT)
+        cx, cy, w, aspect = 0.5, 0.5, 1.0, ASPECT
     else:
-        cx, cy, w = spec
-        cw = W * w
-    ch = cw / ASPECT
+        cx, cy, w, *a = spec
+        aspect = a[0] if a else ASPECT
+    cw = W * w
+    ch = cw / aspect
     if ch > H:
         ch = H
-        cw = ch * ASPECT
+        cw = ch * aspect
     x0 = min(max(cx * W - cw / 2, 0), W - cw)
     y0 = min(max(cy * H - ch / 2, 0), H - ch)
     return im.crop((round(x0), round(y0), round(x0 + cw), round(y0 + ch)))
 
 
 def load(slug):
-    return ImageOps.exif_transpose(Image.open(os.path.join(SRC, slug + '.jpg'))).convert('RGB')
+    # <slug>_calosc bez własnego pliku = drugi kadr z tego samego zdjęcia co <slug>
+    p = os.path.join(SRC, slug + '.jpg')
+    if not os.path.exists(p) and slug.endswith('_calosc'):
+        p = os.path.join(SRC, slug[:-len('_calosc')] + '.jpg')
+    return ImageOps.exif_transpose(Image.open(p)).convert('RGB')
 
 
 def review(done):
