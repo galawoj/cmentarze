@@ -187,7 +187,8 @@
       "bio": "Malarz, grafik i scenograf, profesor Akademii Sztuk Pięknych. Jeden z najbardziej rozpoznawalnych polskich malarzy drugiej połowy XX wieku.",
       "location": "Północno-zachodnia część cmentarza.",
       "lat": 50.251124, "lon": 19.020579, "photos": [
-        { "file": "grob_dudagracz.webp", "caption": "Grób rodziny Duda-Gracz" }
+        { "file": "grob_dudagracz.webp", "caption": "Grób rodziny Duda-Gracz" },
+        { "file": "grob_dudagracz_calosc.webp", "caption": "Widok na cały grób" }
       ]
     },
     {

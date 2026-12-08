@@ -50,7 +50,8 @@ PHOTOS = {
     'grob_cybulski_plyta':     ((0.50, 0.55, 0.90), 'DSCF0726.JPG'),
     'grob_bochenek':           (None,               'DSCF0742.JPG'),
     'grob_bochenek_calosc':    ((0.50, 0.50, 1.00), 'DSCF0744.JPG'),
-    'grob_dudagracz':          ((0.50, 0.45, 0.80), 'IMG_1355.JPG'),
+    'grob_dudagracz':          ((0.50, 0.45, 0.80), 'Duda Gracz2_new.JPG'),     # zbliżenie na napisy
+    'grob_dudagracz_calosc':   ((0.40, 0.50, 0.78, GALLERY), 'Duda Gracz_new.JPG'),  # cały grób z płytą
     # --- Bogucice ---
     'grob_hoppe':              (None,               'DSCF0807.JPG'),
     'grob_hoppe_calosc':       ((0.55, 0.50, 0.90), 'IMG_1028.JPG'),
